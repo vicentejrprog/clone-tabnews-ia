@@ -1,0 +1,33 @@
+# AGENTS.md
+
+## Projeto
+
+Implementação do [TabNews](https://tabnews.com.br) para o [curso.dev](https://curso.dev), utilizando agentes de IA.
+
+- Repositório: https://github.com/vicentejrprog/clone-tabnews-ia
+- Site publicado: https://clone-tabnews-ia-sooty-delta.vercel.app
+
+## Stack
+
+- Next.js com App Router e React
+- JavaScript
+- CSS puro, com estilos globais em `app/globals.css`
+- npm (manter o `package-lock.json` versionado)
+
+As versões das dependências estão em `package.json`.
+
+## Comandos
+
+```bash
+npm install      # instala as dependências
+npm run dev      # servidor de desenvolvimento
+npm run build    # build de produção
+npm run start    # serve o build de produção
+```
+
+## Convenções
+
+- Escolher a solução mais simples, com o mínimo de código necessário.
+- Seguir as convenções atuais do Next.js. Antes de usar uma API, consultar a documentação da versão instalada em `node_modules/next/dist/docs/`.
+- Textos da interface, mensagens de commit e documentação em português.
+- Antes de concluir uma alteração no código, verificar se `npm run build` passa.
