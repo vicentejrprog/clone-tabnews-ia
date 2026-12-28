@@ -31,6 +31,7 @@ npm run format:check # confere a formatação sem alterar
 
 ## Convenções
 
+- O hook de pre-commit (Husky + lint-staged) roda o ESLint e o Prettier nos arquivos preparados para o commit. Não pular com `--no-verify`.
 - Escolher a solução mais simples, com o mínimo de código necessário.
 - Seguir as convenções atuais do Next.js. Antes de usar uma API, consultar a documentação da versão instalada em `node_modules/next/dist/docs/`.
 - Textos da interface, mensagens de commit e documentação em português.
