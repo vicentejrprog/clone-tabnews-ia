@@ -19,7 +19,7 @@ export async function GET() {
       dependencies: {
         database: {
           // A imagem Docker acrescenta a distribuição: "19.0 (Debian ...)".
-          version: "18.0", // errada de propósito, para testar o CI
+          version: versao.split(" ")[0],
           max_connections: maximo,
           opened_connections: abertas,
         },
