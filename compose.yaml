@@ -1,0 +1,18 @@
+services:
+  database:
+    image: postgres:19.0
+    env_file: .env.development
+    healthcheck:
+      # Só por TCP: durante a inicialização o Postgres atende apenas no socket.
+      test: pg_isready -h 127.0.0.1
+      interval: 2s
+      retries: 15
+    ports:
+      # Só a própria máquina acessa o banco local.
+      - "127.0.0.1:5432:5432"
+    volumes:
+      # A partir do Postgres 18 o volume é montado neste nível.
+      - dados_postgres:/var/lib/postgresql
+
+volumes:
+  dados_postgres:

@@ -12,6 +12,7 @@ Implementação do [TabNews](https://tabnews.com.br) para o [curso.dev](https://
 - Next.js com App Router e React
 - JavaScript
 - CSS puro, com estilos globais em `app/globals.css`
+- PostgreSQL 19 em Docker (`compose.yaml`), acessado com `pg`
 - npm (manter o `package-lock.json` versionado)
 
 As versões das dependências estão em `package.json`.
@@ -20,15 +21,21 @@ As versões das dependências estão em `package.json`.
 
 ```bash
 npm install      # instala as dependências
+docker compose up -d # sobe o Postgres local (credenciais em .env.development)
 npm run dev      # servidor de desenvolvimento
 npm run build    # build de produção
 npm run start    # serve o build de produção
-npm test         # faz o build e testa as páginas no servidor de produção
+npm test         # faz o build e testa páginas e rotas (exige o banco no ar)
 npm run lint     # analisa o código com o ESLint
 npm run lint:fix # aplica as correções automáticas do ESLint
 npm run format   # formata os arquivos com o Prettier
 npm run format:check # confere a formatação sem alterar
 ```
+
+## Testes
+
+- Toda rota precisa de um teste E2E em `tests/`, que acessa o servidor e o
+  banco de verdade, sem mocks.
 
 ## Convenções
 
